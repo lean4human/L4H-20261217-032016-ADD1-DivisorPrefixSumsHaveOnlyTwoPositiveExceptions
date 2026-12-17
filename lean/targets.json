@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-032016-ADD1-DivisorPrefixSumsHaveOnlyTwoPositiveExceptions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d23ec295f53bca95a0911d3454a39816a821babae5544f7dcfbf2be177c4821b",
+      "source": {
+        "revision": "b7681ed06f48891ea15ca1806a2c365d0e5e7520",
+        "path": "README.md",
+        "sha256": "8f34dababd268ee25125621c49261d415e1cc2706fc907e14fe6d7553fc67aea",
+        "authors": [
+          "OEIS A167485 contributors"
+        ],
+        "locator": "OEIS A167485, version 1, 1 June 2010, COMMENTS, opening sentence.",
+        "prior_credit": "The OEIS credits Franklin T. Adams-Watters for the sequence entry on 4 November 2009. The revision history credits N. J. A. Sloane for version 1 on 1 June 2010. The individual author of the opening comment is unverified. The fixed Formal Conjectures reference formalizes the two individual exceptions. The related results of Vjekoslav Kovač and Linmiao Xu address growth ratios and partial representability."
+      },
+      "reading": {
+        "en": {
+          "statement": "Call a positive integer $n$ representable if it is the sum of a nonempty initial segment of the increasing list of all positive divisors of some positive integer $m$. The conjecture states that a positive integer $n$ is representable if and only if $n \\ne 2$ and $n \\ne 5$.\n\nThe integers $1$, $3$, and $4$ are represented by summing all divisors of $m=1$, $m=2$, and $m=3$, respectively. A one-term prefix sums to $1$, a two-term prefix sums to at least $3$, and a longer prefix sums to at least $1+2+3=6$. A two-term prefix summing to $5$ would require $4$ to be the second divisor, but then $2$ would also divide $m$ and precede $4$. These small cases make the conjecture equivalent to representability of every integer $n\\ge 6$.",
+          "title": "OEIS A167485 conjecture on the two exceptions to divisor-prefix representation",
+          "value": "Formulates exactly which positive integers are sums of an initial segment of the ordered divisors of some positive integer."
+        },
+        "zh": {
+          "statement": "如果正整数 $n$ 等于某个正整数 $m$ 的全部正约数按递增顺序排列后取非空前缀所得的和，就称它可表示。猜想断言，正整数 $n$ 可表示当且仅当 $n\\ne 2$ 且 $n\\ne 5$。\n\n分别取 $m=1$、$m=2$、$m=3$ 的全部正约数求和，可表示 $1$、$3$、$4$。只取一项时，和为 $1$。取两项时，和至少为 $3$。取三项或更多时，和至少为 $1+2+3=6$。若两项之和为 $5$，第二个约数必须是 $4$，而此时 $2$ 也整除 $m$，且应排在 $4$ 之前。由这些小值可知，该猜想等价于每个整数 $n\\ge 6$ 均可表示。",
+          "title": "OEIS A167485 的约数前缀和表示猜想及两个例外",
+          "value": "精确刻画哪些正整数可写成某个正整数按递增顺序排列的正约数的非空前缀之和。"
+        }
+      }
+    }
+  }
 }
